@@ -1,0 +1,25 @@
+.All-h {
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#first-p{
+    text-align: left;
+    text-color: red;
+    font-size: larger;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.second-l{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.kan{
+    width: 20%;
+    height: 30%;
+    position: relative;
+    margin-left: 40%;
+    display: inline;
+}
+.p-div{
+    background-color: aqua;
+    margin-left: 20%;
+    margin-right: 45%;
+}
